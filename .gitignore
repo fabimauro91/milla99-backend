@@ -5,7 +5,6 @@ env/
 .venv/
 
 # Archivos de configuración sensibles
-.env
 
 # Archivos de bases de datos locales
 *.sqlite3
@@ -22,7 +21,6 @@ __pycache__/
 *.log
 
 # Archivos de VSCode y otros editores
-.vscode/
 .idea/
 
 # Nueva carpeta
@@ -36,3 +34,5 @@ app/test/test_admin_chat.py
 # Entornos
 env.qa
 env.production
+config.bat
+node_modules
