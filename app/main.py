@@ -22,6 +22,8 @@ from .core.sio_events import sio
 import socketio
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     print("🚀 Iniciando la aplicación...")
